@@ -84,7 +84,7 @@ export default function App() {
 
       {/* Футер для кастомізації студентом */}
       <footer className="footer">
-        <p>Розроблено та задеплоєно студентом: <span className="student-name">Ваше Ім'я</span></p>
+        <p>Розроблено та задеплоєно студентом: <span className="student-name">ВАся Дубно</span></p>
       </footer>
     </div>
   )
